@@ -85,7 +85,11 @@ def semanas(filas):
     for valores in totales:
         logs = [math.log1p(v) for v in valores[:5]]
         margen = 2.7764451051977987 * statistics.stdev(logs) / math.sqrt(5)
-        limite = math.expm1(statistics.mean(logs) + margen)
+        # Si la serie historica es constante, su limite exacto es el recuento comun.
+        if all(v == valores[0] for v in valores[:5]):
+            limite = valores[0]
+        else:
+            limite = math.expm1(statistics.mean(logs) + margen)
         consecutivas = consecutivas + 1 if valores[5] > limite else 0
         yield valores[5], round(limite, 1), consecutivas
 
@@ -129,6 +133,11 @@ def main():
     exigir(list(semanas(meta))[-1] == (143, 108.3, 3), "Revisar Meta")
     exigir(list(semanas(menores))[-4:] == [(40, 37.0, 1), (55, 38.8, 2),
                                             (67, 34.9, 3), (78, 34.8, 4)], "Revisar Meta de 0 a 4")
+    mayores = [f for f in meta if f[2] == "60 a 64"]
+    # SE24: 3 supera 2,9827 aunque el limite mostrado sea 3,0.
+    # SE25 y SE26: 2 no supera el limite exacto de 2.
+    exigir(list(semanas(mayores))[-3:] == [(3, 3.0, 1), (2, 2.0, 0), (2, 2.0, 0)],
+           "Revisar comparación estricta y límites históricos constantes")
     exigir(next(f for f in menores if f[0] == "26")[9:11] == ["42", "36"], "Revisar pirámide")
     print("OK  Controles nacionales y del Meta, incluidos los límites de las semanas 23 a 26")
 
