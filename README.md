@@ -2,7 +2,7 @@
 
 Construye un tablero interactivo de **enfermedad diarreica aguda (EDA)** con un solo mensaje. El ejercicio usa las semanas epidemiológicas 1 a 26 de 2026 y cinco años de referencia.
 
-**[Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/Practica_EDA.xlsx)** · [Abrir la versión resuelta](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot.xlsx)
+**[Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/Practica_EDA.xlsx)** · [Abrir la versión resuelta](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/raw/0ab193cd1970a3daf90117cd1c1ffbebafd264d5/excel/EDA_Copilot.xlsx)
 
 > [!NOTE]
 > Todos los recuentos son simulados. La cartografía representa los 32 departamentos de Colombia y Bogotá D. C. Los resultados se prepararon para practicar con Excel.
