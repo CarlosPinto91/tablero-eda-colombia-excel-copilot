@@ -52,4 +52,6 @@ La [versión 1.0](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-co
 
 ## Cartografía y créditos
 
+Para construir el tablero usé [Microsoft Copilot en Excel](https://support.microsoft.com/es-es/excel/copilot/get-started-with-copilot-in-excel) con las tablas **Casos** y **Mapa**.
+
 Marco Geoestadístico Nacional 2025 del [DANE](https://www.dane.gov.co/). Geometrías simplificadas por [ytolosa/mapas-colombia](https://github.com/ytolosa/mapas-colombia) bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Para este ejercicio se adaptaron a trazados SVG. [Fuente, transformaciones y usos del mapa](datos/README.md#cartografía).
